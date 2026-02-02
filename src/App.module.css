@@ -1,0 +1,119 @@
+/* .app {
+	text-align: center;
+} */
+
+.app {
+	background-color: #0b0e14;
+	padding: 25px;
+	display: inline-block;
+	border: 2px solid #fcee0a; /* Фирменный желтый */
+	box-shadow: 0 0 20px rgba(252, 238, 10, 0.2);
+	position: relative;
+	font-family: 'Courier New', Courier, monospace;
+}
+
+.screen {
+	/* color: rgb(132, 0, 255);
+	font-size: 40px;
+	border: 2px solid; */
+	background: rgba(20, 20, 25, 0.8);
+	color: #8400ff;
+	font-size: 40px;
+	min-height: 60px;
+	display: flex;
+	align-items: center;
+	justify-content: flex-end;
+	padding: 10px 20px;
+	margin-bottom: 20px;
+	border-left: 5px solid #8400ff;
+	text-shadow: 0 0 10px #8400ff;
+	letter-spacing: 2px;
+	/* Скошенный угол в стиле киберпанк */
+	clip-path: polygon(0% 0%, 100% 0%, 100% 70%, 95% 100%, 0% 100%);
+	transition: all 0.3s ease;
+}
+
+.resultScreen {
+	/* color: rgb(255, 238, 0);
+	border-color: rgb(132, 0, 255); */
+	color: #fcee0a;
+	text-shadow: 0 0 15px #fcee0a;
+	border-left-color: #fcee0a;
+	background: rgba(252, 238, 10, 0.05);
+}
+
+.buttons {
+	display: flex;
+	gap: 15px;
+}
+
+.leftGroup {
+	display: flex;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 10px;
+	width: 240px;
+}
+
+.rightGroup {
+	display: flex;
+	flex-direction: column;
+	margin-left: 30px;
+	gap: 10px;
+}
+
+.button {
+	/* width: 60px;
+	height: 60px;
+	margin: 10px;
+	font-size: 30px;
+	color: rgb(132, 0, 255); */
+	width: 65px;
+	height: 65px;
+	background: transparent;
+	color: #00f3ff; /* Неоновый голубой */
+	border: 1px solid #00f3ff;
+	font-size: 24px;
+	font-weight: bold;
+	cursor: pointer;
+	position: relative;
+	transition: all 0.2s;
+	text-transform: uppercase;
+	margin: 10px;
+	/* Технологичный вырез */
+	clip-path: polygon(15% 0, 100% 0, 100% 75%, 85% 100%, 0 100%, 0 25%);
+}
+
+.button:hover {
+	background: rgba(0, 243, 255, 0.1);
+	box-shadow: 0 0 15px #00f3ff;
+	transform: scale(1.05);
+}
+
+.button:active {
+	background: #00f3ff;
+	color: #000;
+}
+
+.leftGroup {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 10px; /* Одинаковое расстояние между всеми кнопками */
+	width: 240px;
+}
+
+/* Специфические стили для операторов в правой колонке */
+.rightGroup .button {
+	color: #ff0055; /* Неоновый розовый */
+	border-color: #ff0055;
+}
+
+.rightGroup .button:hover {
+	background: rgba(255, 0, 85, 0.1);
+	box-shadow: 0 0 15px #ff0055;
+}
+
+/* Кнопка "Равно" - выделяем желтым */
+.rightGroup .button:last-child {
+	color: #fcee0a;
+	border-color: #fcee0a;
+}
